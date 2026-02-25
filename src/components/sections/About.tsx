@@ -9,9 +9,9 @@ const About = () => {
                     <div className="relative">
                         <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl border-4 border-brand-gold/20">
                             <img
-                                src="https://images.unsplash.com/photo-1570126688035-1e0adadb4c05?q=80&w=2000&auto=format&fit=crop"
+                                src="/images/Headquaters.png"
                                 alt="Our Headquarters"
-                                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                                className="w-full h-full object-cover hover:scale-105 transition-all duration-700"
                             />
                         </div>
                         <div className="absolute -bottom-8 -right-8 bg-brand-gold p-8 rounded-2xl shadow-xl hidden md:block">

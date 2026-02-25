@@ -4,19 +4,19 @@ const Fleet = () => {
             name: "Executive Hiace",
             capacity: "14-16 Seater",
             features: ["Full AC", "Soft Padding", "USB Charging"],
-            image: "https://images.unsplash.com/photo-1511970222136-127e8d356fa8?q=80&w=2070&auto=format&fit=crop",
+            image: "/images/Haice.png",
         },
         {
             name: "Premium Sienna",
             capacity: "4-6 Seater",
             features: ["Executive Comfort", "Point-to-Point", "Extra Legroom"],
-            image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop",
+            image: "/images/Toyota Sienna.png",
         },
         {
             name: "Luxury Coach",
             capacity: "35+ Seater",
             features: ["Entertainment", "Luggage Space", "Pro Service"],
-            image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=2069&auto=format&fit=crop",
+            image: "/images/LuxuryCoach.png",
         },
     ];
 
